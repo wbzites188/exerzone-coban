@@ -35,7 +35,7 @@
     2: { open: 5 * 60, close: 22 * 60 },   // martes
     3: { open: 5 * 60, close: 22 * 60 },   // miércoles
     4: { open: 5 * 60, close: 22 * 60 },   // jueves
-    5: { open: 5 * 60, close: 21 * 60 },   // viernes
+    5: { open: 5 * 60, close: 22 * 60 },   // viernes
     6: { open: 8 * 60, close: 15 * 60 }    // sábado
   };
 
