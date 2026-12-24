@@ -259,6 +259,54 @@ main { padding-top: 4rem; }
   text-transform: uppercase;
 }
 
+.plan {
+  border: 1px solid var(--line);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  max-width: 34rem;
+}
+.plan__name {
+  margin: 0 0 0.5rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.plan__price {
+  margin: 0 0 1rem;
+  font-weight: 900;
+  font-size: 2.5rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.plan__unit {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+}
+.plan__note {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+}
+.plan__features {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--paper);
+  line-height: 1.6;
+}
+.plan__features li { margin: 0.25rem 0; }
+.subhead {
+  margin: 2rem 0 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--paper);
+  font-size: 1.25rem;
+}
+
 .site-footer {
   padding: 4rem 1.25rem 2rem;
   border-top: 1px solid var(--line);
