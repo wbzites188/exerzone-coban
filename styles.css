@@ -121,7 +121,7 @@ main { padding-top: 4rem; }
   margin: 0;
   font-weight: 900;
   font-stretch: 125%;
-  font-size: clamp(3.5rem, 16vw, 11rem);
+  font-size: clamp(2.5rem, 11vw, 11rem);
   line-height: 0.9;
   text-transform: uppercase;
   letter-spacing: -0.02em;
