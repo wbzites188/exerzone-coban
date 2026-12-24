@@ -156,7 +156,8 @@ main { padding-top: 4rem; }
 }
 
 .marquee {
-  display: inline-flex;
+  display: flex;
+  width: max-content;
   gap: 3rem;
   font-weight: 900;
   font-stretch: 125%;
@@ -165,6 +166,11 @@ main { padding-top: 4rem; }
   letter-spacing: 0.02em;
   animation: marquee 22s linear infinite;
   will-change: transform;
+}
+
+.marquee span {
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 
 @keyframes marquee {
@@ -340,7 +346,7 @@ main { padding-top: 4rem; }
   margin-bottom: 2rem;
 }
 .footer__links a:hover { color: var(--red); }
-.footer__links a[aria-disabled='true'] { color: var(--muted); cursor: not-allowed; }
+.footer__links a[aria-disabled="true"] { color: var(--muted); cursor: not-allowed; }
 
 .legal-links {
   font-size: 0.85rem;
